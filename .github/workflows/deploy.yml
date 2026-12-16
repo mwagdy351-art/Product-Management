@@ -29,9 +29,6 @@ jobs:
         with:
           channel: "stable"
 
-      - name: Fix base href
-        run: sed -i 's|<base href=".*">|<base href="/Product-Management/">|g' web/index.html
-
       - name: Build web
         run: flutter build web --release --base-href /Product-Management/
 
